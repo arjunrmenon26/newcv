@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f7fb;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        header {
+            background: #0b79f7;
+            color: #fff;
+            padding: 32px 40px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.4rem;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: 24px;
+            padding: 32px 40px;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .section h2 {
+            margin-bottom: 16px;
+            font-size: 1.25rem;
+            border-bottom: 2px solid #e4e9f2;
+            padding-bottom: 8px;
+            color: #0b416d;
+        }
+
+        .section p,
+        .section li {
+            line-height: 1.7;
+        }
+
+        .sidebar {
+            background: #f7faff;
+            border-radius: 10px;
+            padding: 24px;
+            height: fit-content;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+            font-size: 1rem;
+            color: #0b416d;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+
+        .experience-item {
+            margin-bottom: 24px;
+        }
+
+        .experience-item h3 {
+            margin: 0 0 6px;
+            font-size: 1.1rem;
+        }
+
+        .experience-item span {
+            display: block;
+            color: #777;
+            margin-bottom: 10px;
+        }
+
+        .experience-item ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .contact-list li {
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+    <a href="C:\Users\Ethnotech\Desktop\Arjun EIE" target="_blank" rel="noopener noreferrer">View My Work</a>
+    <div class="container">
+        <header>
+            <h1>Arjun R Menon</h1>
+            <hr style="height: 3px; background-color: blue; border: none;">
+            <p>Product-focused web developer who writes clean, human-centered interfaces and enjoys turning ideas into reliable user experiences.</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="profile">
+            <div>
+                <section id="about" class="section">
+                    <h2>About Me</h2>
+                    <p>I love learning and experimenting on electronic circuits and and cyber-physical systems.I aM also an HTML/CSS enthusiast and enjoy front end development during my liesure time.</p><br>
+                </section>
+
+                <section id="experience" class="section">
+                    <h2>Experience</h2>
+
+                    <article class="experience-item">
+                        <h3>Front-End Developer</h3>
+                        <span>BrightByte Studio · 2023 – Present</span>
+                        <ul>
+                            <li>Built polished landing pages and customer dashboards with HTML, CSS, and JavaScript.</li>
+                            <li>Improved load performance and accessibility for mobile users, leading to a smoother site experience.</li>
+                            <li>Worked closely with product and UX teams to deliver features on time.</li>
+                        </ul>
+                    </article>
+
+                    <article class="experience-item">
+                        <h3>Junior Web Developer</h3>
+                        <span>Pulse Media Agency · 2021 – 2023</span>
+                        <ul>
+                            <li>Created responsive website layouts and reusable design components.</li>
+                            <li>Maintained and updated client sites while keeping content fresh and aligned with brand goals.</li>
+                            <li>Communicated with stakeholders to refine requirements and provide progress updates.</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <section id="education" class="section">
+                    <h2>Education</h2>
+                    <p>Bachelor of Technology in Electronics and Instrumentation Engineering</p><br>
+                    <p>FISAT, APJ AKTU · Graduated 2029</p><br>
+                </section>
+
+                <details>
+                    <summary>More about my work style</summary>
+                    <p>Focused on building useful, accessible products with clear communication and thoughtful iteration.</p>
+                </details>
+            </div>
+
+            <aside class="sidebar">
+                <section id="contact" class="section">
+                    <h4>Contact</h4>
+                    <ol class="contact-list">
+                        <li>Email: arjunrmenon26@gmail.com</li>
+                        <li>Phone: 8137024500</li>
+                        <li>Website: www.arjunrmenon.dev</li>
+                        <li>Location: Kochi, India</li>
+                    </ol>
+                </section>
+
+                <section class="section">
+                    <h5>Skills</h5>
+                    <ul>
+                        <li>HTML / CSS / JavaScript</li>
+                        <li>Responsive design</li>
+                        <li>Web accessibility</li>
+                        <li>Version control (Git)</li>
+                    </ul>
+                </section>
+
+                <section class="section">
+                    <h6>Tools</h6>
+                    <ul>
+                        <li>Visual Studio Code</li>
+                        <li>Figma</li>
+                        <li>GitHub</li>
+                        <li>Chrome DevTools</li>
+                    </ul>
+                </section>
+
+                <figure>
+                    <blockquote>“Simple, human-focused design matters.”</blockquote>
+                    <figcaption>Personal design philosophy</figcaption>
+                </figure>
+            </aside>
+        </div>
+        <footer style="padding: 20px 40px; text-align: center; color: #555; font-size: 0.95rem;">
+            © 2026 Alex Morgan · Built with semantic HTML structure.
+        </footer>
+    </div>
+</body>
+</html>
